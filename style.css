@@ -1,0 +1,139 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: "Fraunces";
+}
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f2ebe3;
+}
+.container{
+    margin: 0 auto;
+    max-width: 535px;
+    display: flex;
+    align-items: center;
+    /* gap: 1rem; */
+    background-color: white;
+    border-right: 2px solid #f2ebe3;
+    border-radius: 8px;
+}
+
+.img-container{
+    min-width: 45%;
+}
+.product-img{
+    display: block;
+    max-width: 267px;
+    width: 100%;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+.product-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+    max-height: 100%;
+    margin: 1rem 2rem 0;
+}
+
+.perfume{
+    letter-spacing: 3px;
+}
+h1{
+    font-family: "Fraunces";
+    font-weight: 800;
+    color:hsl(212, 21%, 14%);
+    line-height: 1;
+    font-size: 1.8rem;
+}
+h2{
+    color: #3c8067;
+    font-size: 1.8rem;
+}
+.descriptions, .perfume{
+    color: #6c7289;
+    font-family: "Montserrat";
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.prices{
+    display: flex;
+    gap: 0.8rem;
+    justify-content: flex-start;
+    align-items: center;
+}
+.old-price{
+    text-decoration: line-through;
+    color: #6c7289;
+    font-family: "Montserrat";
+    font-size: 14px;
+}
+
+.btn{
+   
+    background-color: #3c8067;
+    padding: 0.7rem 2.5rem;
+    border-radius: 8px;
+    margin: 0 auto;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+}
+a span{
+    text-decoration: none;
+    color: white;
+    font-family: "Montserrat";
+    font-size: 13px;
+    text-decoration: none;
+
+}
+.btn:hover{
+    background-color: hsl(158, 42%, 18%);
+    box-shadow: 1px 1px 0px hsl(158, 42%, 18%);
+    size: 10%;
+}
+a:visited, a:link{
+    text-decoration: none;
+}
+
+@media screen and (width <= 400px) {
+    .container{
+        flex-direction: column;
+        width: 90vw;
+        padding-bottom: 2rem;
+    }
+
+    .img-container{
+        height: 250px;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .product-img{
+        width: 100%;
+        height: 100%;
+        max-width: 90vw;
+        object-fit:cover;
+        border-radius: 10px 10px 0px 0;
+        object-position: 50% 30%;
+    }
+    .btn{
+        padding: 1rem;
+    }
+    h1, h2{
+        font-size: 1.6rem;
+    }
+    .perfume,p{
+        font-size: 11px;
+    }
+    .prices{
+        margin-top: 5px;
+    }
+}
